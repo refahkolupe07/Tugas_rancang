@@ -7,6 +7,7 @@
   /* Colors */
   --color-primary: #0B2B26;
   --color-primary-soft: #1A3A32;
+  --color-navbar: #07201B;
   --color-surface: #DDEFDB;
   --color-surface-card: #FFFFFF;
   --color-surface-image: #E8F1E3;
@@ -48,6 +49,7 @@
 
 body {
   margin: 0;
+  padding-top: 88px;
   background-color: var(--color-surface);
   color: var(--color-text-dark);
   font-family: var(--font-sans);
@@ -191,10 +193,12 @@ a {
    ========================================================================== */
 
 .site-header {
-  position: sticky;
+  position: fixed;
   top: 0;
+  left: 0;
+  right: 0;
   z-index: 50;
-  background-color: var(--color-primary);
+  background-color: var(--color-navbar);
   color: var(--color-on-primary);
 }
 
@@ -213,11 +217,11 @@ a {
 .nav {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 40px;
 }
 
 .nav__link {
-  position: relative;
+  position: sticky;
   padding-block: 4px;
   color: var(--color-on-primary);
   font-size: 1rem;
@@ -254,9 +258,9 @@ a {
 }
 
 .site-header__actions {
-  display: flex;
+  display: block;
   align-items: center;
-  gap: 16px;
+  gap: 20px;
 }
 
 /* ==========================================================================
@@ -315,7 +319,15 @@ a {
    ========================================================================== */
 
 html {
+  font-size: 106.25%;
   scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar {
+  width: 0;
+  height: 0;
 }
 
 .section {
@@ -627,9 +639,14 @@ html {
   :root {
     --gutter: 48px;
   }
+
 }
 
 @media (max-width: 1024px) {
+  body {
+    padding-top: 137px;
+  }
+
   :root {
     --gutter: 24px;
   }
@@ -707,6 +724,10 @@ html {
 }
 
 @media (max-width: 640px) {
+  body {
+    padding-top: 179px;
+  }
+
   .site-header__inner {
     padding-block: 20px;
   }

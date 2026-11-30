@@ -6,6 +6,7 @@
 :root {
   --forest-900: #0B2B26;
   --forest-800: #1A3832;
+  --forest-nav: #07201B;
   --mint-100: #DCEFDC;
   --mint-50: #E8F1E3;
   --mint-200: #D9EFDA;
@@ -49,6 +50,8 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
+html { font-size: 106.25%; }
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -67,10 +70,9 @@ h1, h2, p { margin: 0; }
 
 .container {
   width: 100%;
-  max-width: calc(var(--content-max) + 2 * var(--sp-page-x));
-  margin: 0 auto;
-  padding-left: var(--sp-page-x);
-  padding-right: var(--sp-page-x);
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 80px;
 }
 .icon { width: 1.125rem; height: 1.125rem; flex: none; }
 
@@ -83,56 +85,7 @@ h1, h2, p { margin: 0; }
 }
 .logo em { font-style: italic; color: var(--sage); }
 
-/* Navbar */
-.navbar {
-  background: var(--forest-900);
-  color: var(--text-on-dark);
-  padding-top: var(--sp-lg);
-  padding-bottom: var(--sp-lg);
-}
-.navbar .container {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--sp-lg);
-}
-.nav-links { display: flex; align-items: center; gap: var(--sp-xl); }
-.nav-link {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: var(--sp-xs);
-  padding: var(--sp-xs) 0;
-  font-size: var(--fs-label);
-  line-height: 1.2;
-}
-.nav-link.is-active::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  bottom: 0;
-  width: var(--sp-lg);
-  height: 2px;
-  transform: translateX(-50%);
-  background: var(--amber);
-}
-.nav-actions { display: flex; align-items: center; gap: var(--sp-md); }
-.button-primary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: var(--sp-md) var(--sp-lg);
-  border: 0;
-  border-radius: var(--r-full);
-  background: var(--mint-200);
-  color: var(--forest-900);
-  font-family: var(--font-sans);
-  font-size: var(--fs-body);
-  font-weight: 500;
-  line-height: 1.2;
-  cursor: pointer;
-}
-.button-primary:hover { background: var(--white); }
+/* Navbar: gaya bersama ada di js/matcha-app.css (disamakan dengan Homepage) */
 
 /* Konten */
 .main {
@@ -321,17 +274,19 @@ h1, h2, p { margin: 0; }
 }
 
 /* Tablet */
+@media (max-width: 1280px) {
+  :root { --sp-page-x: 48px; }
+  .container { padding-inline: 48px; }
+}
+
 @media (max-width: 1024px) {
   :root { --sp-page-x: 24px; }
-  .nav-links { gap: var(--sp-lg); }
+  .container { padding-inline: 24px; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
 
 /* Mobile */
 @media (max-width: 640px) {
-  .navbar .container { flex-wrap: wrap; justify-content: center; }
-  .nav-links { order: 3; width: 100%; justify-content: center; gap: var(--sp-md); }
-  .nav-actions { width: 100%; justify-content: center; }
   .main { padding-top: var(--sp-xl); padding-bottom: var(--sp-xl); }
   .login-card { padding: var(--sp-lg); border-radius: var(--r-lg); }
   .social-login { grid-template-columns: 1fr; }

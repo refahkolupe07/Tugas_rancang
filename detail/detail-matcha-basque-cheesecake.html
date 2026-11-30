@@ -7,24 +7,26 @@
   <meta name="description" content="Matcha basque cheesecake dari Matcha holic.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="detail.css">
   <link rel="stylesheet" href="../js/matcha-app.css">
 </head>
 <body>
 
-  <header class="navbar">
-    <div class="container navbar__inner">
-      <a href="../index.html" class="logo" aria-label="Matcha holic — beranda">Matcha <em>holic</em></a>
+  <a class="skip-link" href="#detail-produk">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="../index.html">Matcha <em>holic</em></a>
 
       <nav class="nav" aria-label="Navigasi utama">
-        <a href="../index.html" class="nav__link nav__link--active" aria-current="page">Home</a>
-        <a href="../menu/menu.html" class="nav__link">Menu</a>
-        <a href="#kontak-pop" class="nav__link">Kontak</a>
+        <a class="nav__link nav__link--active" href="../index.html" aria-current="page">Home</a>
+        <a class="nav__link" href="../menu/menu.html">Menu</a>
+        <a class="nav__link" href="../kontak.html">Kontak</a>
       </nav>
 
-      <div class="navbar__actions">
-        <a href="../login.html" class="btn btn--primary">Masuk / Daftar</a>
+      <div class="site-header__actions">
+        <a class="btn btn--primary btn--sm" href="../login.html">Masuk / Daftar</a>
       </div>
     </div>
   </header>
@@ -42,35 +44,59 @@
       <div class="detail">
         <figure class="detail__media">
           <span class="detail__badge">Kue</span>
-          <img src="../menu baru/kue/14-matcha-basque-cheesecake.png" alt="Matcha basque cheesecake — Kue">
+          <img src="../menu baru/kue/14-matcha-basque-cheesecake.png" alt="Matcha basque cheesecake — Kue" loading="eager" decoding="async">
           <figcaption class="detail__caption">Matcha holic / Matcha basque cheesecake</figcaption>
         </figure>
 
         <div class="detail__info">
           <p class="eyebrow">Kue</p>
           <h1 class="detail__title">Matcha basque cheesecake</h1>
-          <p class="detail__price">Rp 50.000</p>
+
+          <div class="rating" role="img" aria-label="Rating 5 dari 5 bintang">
+            <span class="rating__stars" aria-hidden="true">
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2.7l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.3l-5.72 3.01 1.09-6.37L2.74 9.43l6.4-.93L12 2.7Z"></path></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2.7l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.3l-5.72 3.01 1.09-6.37L2.74 9.43l6.4-.93L12 2.7Z"></path></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2.7l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.3l-5.72 3.01 1.09-6.37L2.74 9.43l6.4-.93L12 2.7Z"></path></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2.7l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.3l-5.72 3.01 1.09-6.37L2.74 9.43l6.4-.93L12 2.7Z"></path></svg>
+              <svg class="star" viewBox="0 0 24 24"><path d="M12 2.7l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.3l-5.72 3.01 1.09-6.37L2.74 9.43l6.4-.93L12 2.7Z"></path></svg>
+            </span>
+            <span class="rating__value">5.0</span>
+          </div>
+
+          <div class="detail__price">
+            <span class="detail__price-label">Harga</span>
+            <span class="detail__price-value">Rp 50.000</span>
+          </div>
+
           <p class="detail__desc">
             Cheesecake matcha bergaya Basque dengan permukaan kecokelatan dan bagian tengah
             yang lembut. Rasa cream cheese yang kaya berpadu matcha pekat.
           </p>
 
-          <div class="rating" role="img" aria-label="Rating 5 dari 5 bintang">
-            <svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.7l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.3l-5.72 3.01 1.09-6.37L2.74 9.43l6.4-.93L12 2.7Z"></path></svg>
-            <svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.7l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.3l-5.72 3.01 1.09-6.37L2.74 9.43l6.4-.93L12 2.7Z"></path></svg>
-            <svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.7l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.3l-5.72 3.01 1.09-6.37L2.74 9.43l6.4-.93L12 2.7Z"></path></svg>
-            <svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.7l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.3l-5.72 3.01 1.09-6.37L2.74 9.43l6.4-.93L12 2.7Z"></path></svg>
-            <svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.7l2.86 5.8 6.4.93-4.63 4.51 1.09 6.37L12 17.3l-5.72 3.01 1.09-6.37L2.74 9.43l6.4-.93L12 2.7Z"></path></svg>
-          </div>
+          <ul class="detail__meta" aria-label="Informasi layanan">
+            <li class="chip">
+              <svg class="chip__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+              Delivery
+            </li>
+            <li class="chip">
+              <svg class="chip__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></svg>
+              Take away
+            </li>
+            <li class="chip">
+              <svg class="chip__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg>
+              Kue
+            </li>
+          </ul>
 
           <hr class="divider">
 
           <div class="detail__actions">
-
-            <a class="btn btn--solid" href="#pesan-form">Pesan</a>
+            <a class="btn btn--solid" href="#pesan-form">
+              Pesan
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
             <a href="../menu/menu.html" class="btn btn--outline">Kembali ke menu</a>
           </div>
-
         </div>
       </div>
     </div>
@@ -94,7 +120,7 @@
           <h2 class="footer__heading">Informasi</h2>
           <a href="#" class="footer__link">Tentang kami</a>
           <a href="#" class="footer__link">Kebijakan privasi</a>
-          <a href="#kontak-pop" class="footer__link">Kontak</a>
+          <a href="../kontak.html" class="footer__link">Kontak</a>
         </nav>
 
         <div class="footer__col">
@@ -239,42 +265,6 @@
       <div class="mh-pop__actions">
         <a class="mh-btn mh-btn--dark" href="../menu/menu.html">Kembali ke menu</a>
         <a class="mh-btn mh-btn--light" href="#detail-produk">Tutup</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="mh-overlay" id="kontak-pop" role="dialog" aria-modal="true" aria-labelledby="kontak-pop-judul">
-    <div class="mh-pop">
-      <a class="mh-pop__close" href="#" aria-label="Tutup">&times;</a>
-      <p class="mh-pop__badge" id="kontak-pop-judul-label">Informasi kontak</p>
-      <h2 class="mh-pop__title" id="kontak-pop-judul">Kontak Matcha holic</h2>
-      <p class="mh-pop__sub">Kanal kontak resmi Matcha holic. Bagian yang belum tersedia di proyek ditandai placeholder.</p>
-
-      <dl class="mh-kontak">
-        <div class="mh-kontak__row">
-          <dt class="mh-kontak__label">Alamat kedai</dt>
-          <dd class="mh-kontak__value"><span class="mh-kontak__todo">[Belum tersedia &mdash; perlu dilengkapi]</span></dd>
-        </div>
-        <div class="mh-kontak__row">
-          <dt class="mh-kontak__label">WhatsApp / Telepon</dt>
-          <dd class="mh-kontak__value"><span class="mh-kontak__todo">[Belum tersedia &mdash; perlu dilengkapi]</span></dd>
-        </div>
-        <div class="mh-kontak__row">
-          <dt class="mh-kontak__label">Email</dt>
-          <dd class="mh-kontak__value"><span class="mh-kontak__todo">[Belum tersedia &mdash; perlu dilengkapi]</span></dd>
-        </div>
-        <div class="mh-kontak__row">
-          <dt class="mh-kontak__label">Jam operasional</dt>
-          <dd class="mh-kontak__value"><span class="mh-kontak__todo">[Belum tersedia &mdash; perlu dilengkapi]</span></dd>
-        </div>
-        <div class="mh-kontak__row">
-          <dt class="mh-kontak__label">Media sosial</dt>
-          <dd class="mh-kontak__value"><span class="mh-kontak__todo">[Belum tersedia &mdash; perlu dilengkapi]</span></dd>
-        </div>
-      </dl>
-
-      <div class="mh-pop__actions">
-        <a class="mh-btn mh-btn--dark" href="#">Tutup</a>
       </div>
     </div>
   </div>
