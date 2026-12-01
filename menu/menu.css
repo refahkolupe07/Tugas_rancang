@@ -742,8 +742,35 @@ label.pagination__page:hover {
     font-size: 0.8125rem;
   }
 
+  /* Dua kolom agar kartu tidak terlalu besar di layar kecil */
   .product-grid {
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-sm);
+  }
+
+  .product-card {
+    padding: var(--space-xs);
+    border-radius: var(--radius-md);
+  }
+
+  .product-card__media {
+    aspect-ratio: 4 / 3;
+  }
+
+  .product-card__body {
+    padding: var(--space-sm) 4px 4px;
+  }
+
+  .product-card__name {
+    font-size: 1rem;
+  }
+
+  .product-card__price {
+    font-size: 1rem;
+  }
+
+  .product-card__category {
+    font-size: 0.75rem;
   }
 
   .menu-toolbar {
@@ -754,6 +781,14 @@ label.pagination__page:hover {
 
   .pagination {
     grid-column: 1;
+  }
+
+  /* Banyak tombol halaman tidak muat dalam satu baris di layar kecil.
+     Biarkan membungkus agar tidak menimbulkan gulir horizontal. */
+  .pagination,
+  .pagination__set {
+    flex-wrap: wrap;
+    justify-content: center;
   }
 
   .menu-toolbar > .btn {

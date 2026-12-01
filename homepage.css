@@ -50,6 +50,7 @@
 body {
   margin: 0;
   padding-top: 88px;
+  overflow-x: hidden;
   background-color: var(--color-surface);
   color: var(--color-text-dark);
   font-family: var(--font-sans);
@@ -221,7 +222,7 @@ a {
 }
 
 .nav__link {
-  position: sticky;
+  position: relative;
   padding-block: 4px;
   color: var(--color-on-primary);
   font-size: 1rem;
@@ -258,7 +259,7 @@ a {
 }
 
 .site-header__actions {
-  display: block;
+  display: flex;
   align-items: center;
   gap: 20px;
 }
@@ -765,8 +766,32 @@ html::-webkit-scrollbar {
     margin-top: 40px;
   }
 
+  /* Dua kolom agar kartu tidak terlalu besar di layar kecil */
   .menu-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .menu-card {
+    padding: 8px 8px 14px;
+    border-radius: var(--radius-sm);
+  }
+
+  .menu-card__media {
+    margin-bottom: 12px;
+    padding: 10px;
+  }
+
+  .menu-card__name {
+    font-size: 1rem;
+  }
+
+  .menu-card__price {
+    font-size: 1rem;
+  }
+
+  .menu-card__category {
+    font-size: 0.6875rem;
   }
 
   .site-footer__grid {

@@ -68,6 +68,7 @@ body {
   font-family: var(--font-sans);
   font-size: var(--fs-body);
   line-height: 1.6;
+  overflow-x: hidden;
 }
 
 a { color: inherit; text-decoration: none; }
@@ -326,7 +327,7 @@ h1, h2, p { margin: 0; }
 /* ---------- Mobile ---------- */
 @media (max-width: 640px) {
   .main { padding-top: var(--sp-xl); padding-bottom: var(--sp-xl); }
-  .register-card { padding: var(--sp-lg); border-radius: var(--r-lg); }
+  .register-card { padding: var(--sp-md); border-radius: var(--r-md); }
   .social-login { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; }
   .footer-bottom { flex-direction: column; }

@@ -288,7 +288,7 @@ h1, h2, p { margin: 0; }
 /* Mobile */
 @media (max-width: 640px) {
   .main { padding-top: var(--sp-xl); padding-bottom: var(--sp-xl); }
-  .login-card { padding: var(--sp-lg); border-radius: var(--r-lg); }
+  .login-card { padding: var(--sp-md); border-radius: var(--r-md); }
   .social-login { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; }
   .footer-bottom { flex-direction: column; }

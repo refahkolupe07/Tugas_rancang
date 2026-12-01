@@ -1078,7 +1078,12 @@ body:has(#bayar-cod:checked) .mh-struk__belum {
   }
 
   .detail__media {
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 4 / 3;
+    border-radius: var(--radius-lg);
+  }
+
+  .detail__info {
+    padding: 20px 18px;
     border-radius: var(--radius-lg);
   }
 

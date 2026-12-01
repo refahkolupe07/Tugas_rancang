@@ -476,6 +476,7 @@ a.button-social {
 /* Ruang untuk navbar tetap (fixed) agar konten tidak tertutup */
 body {
   padding-top: 88px;
+  overflow-x: hidden;
 }
 
 .site-header__inner {
